@@ -54,28 +54,10 @@ a {
   min-width: 230px;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 6px;
-  background: var(--brand);
-  color: #fff;
-  font-weight: 700;
-  letter-spacing: 0;
-}
-
-.brand strong,
-.brand small {
+.brand-logo {
   display: block;
-  line-height: 1.25;
-}
-
-.brand small {
-  color: var(--muted);
-  font-size: 0.78rem;
-  font-family: Arial, sans-serif;
+  height: 52px;
+  width: auto;
 }
 
 .site-nav {
@@ -263,6 +245,16 @@ h3 {
   box-shadow: var(--shadow);
 }
 
+.leadership-role {
+  margin-top: -6px;
+  color: var(--brand);
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
 .highlight-panel span,
 .contact-panel span {
   display: block;
@@ -414,6 +406,21 @@ h3 {
 
 .site-footer a {
   color: #fff;
+}
+
+.social-links {
+  display: flex;
+  gap: 18px;
+}
+
+.social-links a {
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 980px) {
